@@ -1,0 +1,6 @@
+test("Concatena os elementos do array", () => {
+  let array2: string[] = ['Arrays', 'com', 'TypeScript'];
+  let Arrayconcatenado: string = array.join(" ");
+  
+  expect(Arrayconcatenado).toBe("Arrays com Typescript");
+});
